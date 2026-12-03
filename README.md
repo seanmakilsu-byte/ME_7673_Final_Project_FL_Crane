@@ -181,8 +181,6 @@ The simulation results, figures, quantitative comparisons, and discussion are pr
 
 References are provided in the final project report.
 
-Additional attribution for externally developed code should be included here where applicable.
-
 ## 9. AI Use and Personal Contributions
 
 AI was used to assist in writing LATEX equations, helping with code syntax and conceptual issues to help derive equations.
