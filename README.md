@@ -149,8 +149,6 @@ Each simulation case produces the following comparison figures:
 
 For Feedback Linearization, the velocity profiles are the directly calculated controller commands. For PD + RG, the velocity profiles are the trolley velocities obtained from the Reference Governor simulation.
 
-The RMS tracking errors for both controllers are displayed in the MATLAB Command Window.
-
 The simulation results can be compared with the figures and quantitative results presented in the final project report located in the `Write ups` folder.
 
 ### 6.6 Supporting Functions and Helper Code
@@ -179,21 +177,13 @@ The two controllers are compared using:
 
 The simulation results, figures, quantitative comparisons, and discussion are provided in the final project report.
 
-## 8. Conclusions and Limitations
-
-Feedback linearization and PD with a reference governor provide different advantages and limitations for nonlinear gantry crane control.
-
-The simulations investigate the trade-offs between payload tracking performance, swing suppression, commanded velocity oscillations, and robustness to model uncertainty.
-
-The theoretical closed-loop stability analysis applies to the nominal, unsaturated tracking-error dynamics when the feedback linearization decoupling matrix is invertible. Internal pendulum responses are evaluated through simulation.
-
-## 9. References
+## 8. References
 
 References are provided in the final project report.
 
 Additional attribution for externally developed code should be included here where applicable.
 
-## 10. AI Use and Personal Contributions
+## 9. AI Use and Personal Contributions
 
 AI was used to assist in writing LATEX equations, helping with code syntax and conceptual issues to help derive equations.
 
