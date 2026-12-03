@@ -37,13 +37,15 @@ The analysis includes:
 The detailed model, mathematical derivations, and stability analysis are provided in the project documentation.
 
 
+
 ## 3. Project Documentation
 
 The following documents contain the complete technical report and supporting mathematical derivations:
 
-- [Final Project Report](Write%20ups/ME_7673_Project_Report.pdf): Nonlinear model, system parameters, controller design, simulation results, performance comparison, and discussion.
+- [Final Project Report](Write%20ups/Maki_Sean_ME_7673_Project_Write_up_report.pdf): Nonlinear model, system parameters, controller design, simulation results, performance comparison, and discussion.
 
-- [Handwritten Derivations](Write%20ups/Handwritten_Derivations.pdf): Equilibrium points, feedback linearization controller derivation, Lyapunov stability analysis, and controller gain selection.
+- [Handwritten Notes and Derivations](Write%20ups/handwritten_notes_and_derivations.pdf): Equilibrium points, feedback linearization controller derivation, Lyapunov stability analysis, and controller gain selection.
+
 
 ## 4. Repository Structure
 
