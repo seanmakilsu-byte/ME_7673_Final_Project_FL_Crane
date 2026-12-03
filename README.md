@@ -116,7 +116,6 @@ To reproduce the results for a selected simulation case:
    - Simulates the Feedback Linearization controller using `ode45`.
    - Imports the Reference Governor simulation results from the CSV file.
    - Calculates the payload positions and tracking errors.
-   - Calculates the RMS tracking error for both controllers.
    - Generates the comparison figures used in the project report.
 
 3. Repeat this process for each of the four simulation folders.
